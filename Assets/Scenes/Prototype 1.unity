@@ -542,7 +542,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   speed: 30
   turnSpeed: 30
-  moveInput: {x: 0, y: 0}
   moveAction:
     m_Name: Move
     m_Type: 0
